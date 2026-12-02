@@ -1,0 +1,6 @@
+localsort
+oddeven
+test_quicksort
+*.o
+__pycache__/
+.venv/
