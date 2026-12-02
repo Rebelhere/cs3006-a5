@@ -7,7 +7,7 @@ four-machine setup and measurements are intentionally left for the team stage.
 
 - GCC with OpenMP support
 - Open MPI 4.1.6 development tools (`mpicc` and `mpirun`)
-- Python 3 and Matplotlib for A4 plots
+- Python 3 and Matplotlib 3.9+ for A4 plots
 
 Build both programs with `make`; `make localsort` builds only the Part A driver.
 `make test` runs focused sequential/OpenMP quicksort tests.
@@ -32,6 +32,9 @@ python3 results/analyze.py --a4-only
 
 The experiment scripts store all repetitions under `results/`. `analyze.py`
 generates the A4 summary table and `results/a4_speedup.png`.
+Install the plotting dependency in a virtual environment with
+`python3 -m venv .venv && .venv/bin/pip install -r requirements-a4.txt`, then
+run the analysis with `.venv/bin/python results/analyze.py --a4-only`.
 
 ## Part B
 
