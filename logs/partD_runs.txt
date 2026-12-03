@@ -1,0 +1,18 @@
+# m=1 run 1, 2026-12-04 00:58:46 PKT
+$ mpirun --mca pml ob1 --mca btl self,vader,tcp --mca btl_tcp_if_include 100.64.0.0/10 --mca oob_tcp_if_include 100.64.0.0/10 -x HWLOC_COMPONENTS --mca hwloc_base_topo_file /home/pa5cluster/pa5/pa5_topo.xml --hostfile /home/pa5cluster/pa5/hosts/hosts1 --map-by node --bind-to none -np 1 -x OMP_NUM_THREADS=4 /home/pa5cluster/pa5/turn-23L-0518/oddeven 134217728 3006 65536
+rank 0 on computer: threads=4 keys=134217728 local=5.388451 comm=0.000000 merge=0.000000
+RESULT,1,134217728,5.388452,5.388451,0.000000,0.000000,OK
+# m=2 run 1, 2026-12-04 00:59:10 PKT
+$ mpirun --mca pml ob1 --mca btl self,vader,tcp --mca btl_tcp_if_include 100.64.0.0/10 --mca oob_tcp_if_include 100.64.0.0/10 -x HWLOC_COMPONENTS --mca hwloc_base_topo_file /home/pa5cluster/pa5/pa5_topo.xml --hostfile /home/pa5cluster/pa5/hosts/hosts2 --map-by node --bind-to none -np 1 -x OMP_NUM_THREADS=4 /home/pa5cluster/pa5/turn-23L-0518/oddeven 134217728 3006 65536 : -np 1 -x OMP_NUM_THREADS=4 /home/pa5cluster/pa5/turn-23L-0518/oddeven 134217728 3006 65536
+# m=1 run 1, 2026-12-04 01:08:53 PKT
+$ mpirun --mca pml ob1 --mca btl self,vader,tcp --mca btl_tcp_if_include 100.64.0.0/10 --mca oob_tcp_if_include 100.64.0.0/10 -x HWLOC_COMPONENTS --mca hwloc_base_topo_file /home/pa5cluster/pa5/pa5_topo.xml --hostfile /home/pa5cluster/pa5/hosts/hosts1 --map-by node --bind-to none -np 1 -x OMP_NUM_THREADS=4 /home/pa5cluster/pa5/turn-23L-0518/oddeven 134217728 3006 65536
+rank 0 on computer: threads=4 keys=134217728 local=7.170253 comm=0.000000 merge=0.000000
+RESULT,1,134217728,7.170254,7.170253,0.000000,0.000000,OK
+# m=1 run 2, 2026-12-04 01:09:01 PKT
+$ mpirun --mca pml ob1 --mca btl self,vader,tcp --mca btl_tcp_if_include 100.64.0.0/10 --mca oob_tcp_if_include 100.64.0.0/10 -x HWLOC_COMPONENTS --mca hwloc_base_topo_file /home/pa5cluster/pa5/pa5_topo.xml --hostfile /home/pa5cluster/pa5/hosts/hosts1 --map-by node --bind-to none -np 1 -x OMP_NUM_THREADS=4 /home/pa5cluster/pa5/turn-23L-0518/oddeven 134217728 3006 65536
+rank 0 on computer: threads=4 keys=134217728 local=5.508616 comm=0.000000 merge=0.000000
+RESULT,1,134217728,5.508617,5.508616,0.000000,0.000000,OK
+# m=1 run 3, 2026-12-04 01:09:08 PKT
+$ mpirun --mca pml ob1 --mca btl self,vader,tcp --mca btl_tcp_if_include 100.64.0.0/10 --mca oob_tcp_if_include 100.64.0.0/10 -x HWLOC_COMPONENTS --mca hwloc_base_topo_file /home/pa5cluster/pa5/pa5_topo.xml --hostfile /home/pa5cluster/pa5/hosts/hosts1 --map-by node --bind-to none -np 1 -x OMP_NUM_THREADS=4 /home/pa5cluster/pa5/turn-23L-0518/oddeven 134217728 3006 65536
+rank 0 on computer: threads=4 keys=134217728 local=5.557374 comm=0.000000 merge=0.000000
+RESULT,1,134217728,5.557375,5.557374,0.000000,0.000000,OK

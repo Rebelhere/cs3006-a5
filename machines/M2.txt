@@ -1,0 +1,37 @@
+==== PA5 machine report: M2 ====
+Captured               2026-12-03 19:14:08 PKT
+Hostname               rebelhere-ThinkPad-T480
+User                   pa5cluster
+OS                     Ubuntu 26.04.1 LTS
+Kernel                 7.0.0-44-generic
+Environment            native Linux
+---- CPU ----
+Architecture:                            x86_64
+CPU(s):                                  8
+Model name:                              Intel(R) Core(TM) i5-8250U CPU @ 1.60GHz
+Thread(s) per core:                      2
+Core(s) per socket:                      4
+Socket(s):                               1
+CPU max MHz:                             3400.0000
+L3 cache:                                6 MiB (1 instance)
+Physical cores         4
+Freq. governor         powersave
+---- Memory ----
+               total        used        free      shared  buff/cache   available
+Mem:           7.0Gi       3.9Gi       912Mi       630Mi       2.9Gi       3.1Gi
+---- Power ----
+On AC power            yes
+---- Network ----
+wlp3s0           UP             192.168.0.175/24
+Default interface      wlp3s0
+Link type              Wi-Fi
+	SSID: @CS@_5G
+	freq: 5765.0
+	rx bitrate: 433.3 MBit/s VHT-MCS 9 80MHz short GI VHT-NSS 1
+	tx bitrate: 650.0 MBit/s VHT-MCS 7 80MHz short GI VHT-NSS 2
+---- Toolchain ----
+gcc                    gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+mpicc                  mpicc: Open MPI 4.1.6 (Language: C)
+mpirun                 mpirun (Open MPI) 4.1.6
+SHA of pa5_common.h    151002e16a483b2c
+==== end ====

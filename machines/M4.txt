@@ -1,0 +1,37 @@
+==== PA5 machine report: M4 ====
+Captured               2026-12-03 19:14:09 PKT
+Hostname               avex
+User                   pa5cluster
+OS                     Garuda Linux
+Kernel                 7.2.4-zen2-1-zen
+Environment            native Linux
+---- CPU ----
+Architecture:                            x86_64
+CPU(s):                                  12
+Model name:                              Intel(R) Core(TM) i5-10500H CPU @ 2.50GHz
+Thread(s) per core:                      2
+Core(s) per socket:                      6
+Socket(s):                               1
+CPU max MHz:                             4500.0000
+L3 cache:                                12 MiB (1 instance)
+Physical cores         6
+Freq. governor         powersave
+---- Memory ----
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       4.1Gi       4.6Gi       740Mi       8.0Gi        11Gi
+---- Power ----
+On AC power            yes
+---- Network ----
+wlo1             UP             192.168.0.172/24
+Default interface      wlo1
+Link type              Wi-Fi
+	SSID: @CS@_5G
+	freq: 5765.0
+	rx bitrate: 866.7 MBit/s VHT-MCS 9 80MHz short GI VHT-NSS 2
+	tx bitrate: 866.7 MBit/s VHT-MCS 9 80MHz short GI VHT-NSS 2
+---- Toolchain ----
+gcc                    gcc (GCC) 16.2.1 20260810
+mpicc                  mpicc: Open MPI 4.1.6 (Language: C)
+mpirun                 mpirun (Open MPI) 4.1.6
+SHA of pa5_common.h    151002e16a483b2c
+==== end ====

@@ -1,0 +1,43 @@
+==== PA5 machine report: M1 ====
+Captured               2026-12-03 19:14:08 PKT
+Hostname               computer
+User                   pa5cluster
+OS                     Ubuntu 24.04.5 LTS
+Kernel                 7.0.0-44-generic
+Environment            native Linux
+---- CPU ----
+Architecture:                            x86_64
+CPU(s):                                  8
+Model name:                              Intel(R) Core(TM) i7-7820HQ CPU @ 2.90GHz
+Thread(s) per core:                      2
+Core(s) per socket:                      4
+Socket(s):                               1
+CPU max MHz:                             3900.0000
+L3 cache:                                8 MiB (1 instance)
+Physical cores         4
+Freq. governor         powersave
+---- Memory ----
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       7.5Gi       1.7Gi       1.2Gi       7.3Gi       8.0Gi
+---- Power ----
+On AC power            yes
+---- Network ----
+wlp2s0           UP             192.168.0.145/24
+virbr0           DOWN           192.168.122.1/24
+br-6a23727ac94d  DOWN           172.21.0.1/16
+br-73ce430e3ec3  DOWN           172.20.0.1/16
+br-b70fd256f795  DOWN           172.19.0.1/16
+br-de3d285456fe  DOWN           172.18.0.1/16
+docker0          DOWN           172.17.0.1/16
+Default interface      wlp2s0
+Link type              Wi-Fi
+	SSID: @CS@_5G
+	freq: 5765.0
+	rx bitrate: 390.0 MBit/s VHT-MCS 9 80MHz VHT-NSS 1
+	tx bitrate: 780.0 MBit/s VHT-MCS 8 80MHz short GI VHT-NSS 2
+---- Toolchain ----
+gcc                    gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+mpicc                  mpicc: Open MPI 4.1.6 (Language: C)
+mpirun                 mpirun (Open MPI) 4.1.6
+SHA of pa5_common.h    151002e16a483b2c
+==== end ====

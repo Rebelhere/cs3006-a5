@@ -1,0 +1,15 @@
+Link-throughput values used in the Part D estimates
+
+Source: PA5_PartD_estimates_23L-0518.docx, Table 5, supplied with the
+assignment results. The source describes one 8 MB MPI transfer per direction.
+Values marked measured are transcribed as reported; M4 -> M3 is explicitly an
+assumption, not a measured transfer.
+
+Direction    Throughput (Mb/s)    Status
+M1 -> M3      19.6                 Measured
+M3 -> M1       6.0                 Measured
+M3 -> M4       5.5                 Measured
+M4 -> M2       2.4                 Measured
+M2 -> M4       2.4                 Measured
+M4 -> M3       4.4                 Assumed; M3 was offline, so M4's rate to M1
+                                   was used as the estimate.

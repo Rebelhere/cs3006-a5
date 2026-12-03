@@ -1,0 +1,7 @@
+# Goal 6 test, 2026-12-04 00:56:22 PKT
+$ mpirun --mca pml ob1 --mca btl self,vader,tcp --mca btl_tcp_if_include 100.64.0.0/10 --mca oob_tcp_if_include 100.64.0.0/10 -x HWLOC_COMPONENTS --mca hwloc_base_topo_file /home/pa5cluster/pa5/pa5_topo.xml --hostfile /home/pa5cluster/pa5/hosts/hosts4 --map-by node --bind-to none -np 1 -x OMP_NUM_THREADS=4 /home/pa5cluster/pa5/turn-23L-0518/oddeven 1000003 3006 65536 : -np 1 -x OMP_NUM_THREADS=4 /home/pa5cluster/pa5/turn-23L-0518/oddeven 1000003 3006 65536 : -np 1 -x OMP_NUM_THREADS=6 /home/pa5cluster/pa5/turn-23L-0518/oddeven 1000003 3006 65536 : -np 1 -x OMP_NUM_THREADS=4 /home/pa5cluster/pa5/turn-23L-0518/oddeven 1000003 3006 65536
+rank 0 on computer: threads=4 keys=250001 local=0.015382 comm=18.530109 merge=0.003745
+rank 1 on pa5-m3: threads=4 keys=250001 local=0.033050 comm=48.262049 merge=0.009221
+rank 2 on avex: threads=6 keys=250001 local=0.006277 comm=47.627593 merge=0.002566
+rank 3 on rebelhere-ThinkPad-T480: threads=4 keys=250000 local=0.010961 comm=42.077104 merge=0.003362
+RESULT,4,1000003,48.355126,0.033050,48.262049,0.009221,OK

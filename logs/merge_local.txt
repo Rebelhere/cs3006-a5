@@ -1,0 +1,16 @@
+# merge input: oddeven on M1 only, 2026-12-04 01:13:24 PKT; RESULT columns p,n,T,T_local,T_comm,T_merge,status
+# p=2, M1 only
+rank 0 on computer: threads=1 keys=67108864 local=7.898972 comm=0.260142 merge=0.536229
+rank 1 on computer: threads=1 keys=67108864 local=8.011276 comm=0.147844 merge=0.503172
+RESULT,2,134217728,8.695367,8.011276,0.260142,0.536229,OK
+# p=3, M1 only
+rank 0 on computer: threads=1 keys=44739243 local=5.223300 comm=0.444407 merge=0.552142
+rank 1 on computer: threads=1 keys=44739243 local=5.162949 comm=0.353938 merge=0.624306
+rank 2 on computer: threads=1 keys=44739242 local=5.191515 comm=0.581520 merge=0.328411
+RESULT,3,134217728,6.219882,5.223300,0.581520,0.624306,OK
+# p=4, M1 only
+rank 0 on computer: threads=1 keys=33554432 local=3.775127 comm=0.249274 merge=0.457983
+rank 1 on computer: threads=1 keys=33554432 local=3.782997 comm=0.251008 merge=0.543706
+rank 2 on computer: threads=1 keys=33554432 local=3.764584 comm=0.257545 merge=0.554107
+rank 3 on computer: threads=1 keys=33554432 local=3.778563 comm=0.261674 merge=0.439240
+RESULT,4,134217728,4.577733,3.782997,0.261674,0.554107,OK

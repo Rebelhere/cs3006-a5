@@ -1,0 +1,1 @@
+# 2026-12-04: M4 was on battery from about 00:56 PKT; its block sorts in local_blocks.txt ran on battery

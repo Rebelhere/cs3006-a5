@@ -1,0 +1,32 @@
+==== PA5 machine report: M3 ====
+Captured               2026-12-03 14:14:09 UTC
+Hostname               pa5-m3
+User                   pa5cluster
+OS                     Ubuntu 26.04.1 LTS
+Kernel                 7.0.0-44-generic
+Environment            native Linux
+---- CPU ----
+Architecture:                            x86_64
+CPU(s):                                  4
+Model name:                              Intel(R) Core(TM) i5-6300HQ CPU @ 2.30GHz
+Thread(s) per core:                      1
+Core(s) per socket:                      4
+Socket(s):                               1
+L3 cache:                                24 MiB (4 instances)
+Physical cores         4
+---- Memory ----
+               total        used        free      shared  buff/cache   available
+Mem:           7.3Gi       2.3Gi       1.4Gi        64Mi       3.9Gi       4.9Gi
+---- Power ----
+On AC power            yes
+---- Network ----
+enp0s3           UP             192.168.0.76/24
+Default interface      enp0s3
+Link type              wired, or unknown (WSL2 hides it: record it by hand)
+Link speed (Mb/s)      -1
+---- Toolchain ----
+gcc                    gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+mpicc                  mpicc: Open MPI 4.1.6 (Language: C)
+mpirun                 mpirun (Open MPI) 4.1.6
+SHA of pa5_common.h    151002e16a483b2c
+==== end ====

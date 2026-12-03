@@ -1,0 +1,6 @@
+# 2026-12-04 00:56:17 PKT on computer
+$ mpirun --mca pml ob1 --mca btl self,vader,tcp --mca btl_tcp_if_include 100.64.0.0/10 --mca oob_tcp_if_include 100.64.0.0/10 -x HWLOC_COMPONENTS --mca hwloc_base_topo_file /home/pa5cluster/pa5/pa5_topo.xml --hostfile /home/pa5cluster/pa5/hosts/hosts4 --map-by node -np 4 hostname
+computer
+avex
+pa5-m3
+rebelhere-ThinkPad-T480
