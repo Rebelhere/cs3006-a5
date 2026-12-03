@@ -4,3 +4,11 @@ test_quicksort
 *.o
 __pycache__/
 .venv/
+
+# Keep task notes, imported snapshots, and review PDFs out of future commits.
+/README_FIRST.txt
+/README_FIRST.md
+/readme_first.md
+/repo_files/
+/writeup_23L-0518.pdf
+/writeup_23L-0518_review.pdf
